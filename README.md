@@ -28,3 +28,8 @@ unsloth/OpenMathReasoning-mini : https://huggingface.co/datasets/unsloth/OpenMat
 This project makes extensive use of the optimized training resources provided by Unsloth and inspired by their training guide
 [https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide/tutorial-train-your-own-reasoning-model-with-grpo]
 
+
+
+Tweaking the existing implementations of BLIP-2 in transformers 
+[https://github.com/huggingface/transformers]
+
