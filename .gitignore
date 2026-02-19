@@ -1,0 +1,14 @@
+/venv
+.env
+PhysReason_full/
+PhysReason-mini/
+camel-physics.parquet
+error_thrown.txt
+
+phy_1.png
+Receipts_eval.png 
+
+checkpoint-1500/
+blip_eval.py
+__pycache__/
+sft-baseline-qwen0.6b/
