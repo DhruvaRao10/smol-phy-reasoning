@@ -3,6 +3,15 @@
 ### This is an attempt at building a smol LM capable of graduate and above level of reasoning in Physics
 
 
+**Work in progress. The code is on the branches below, not on master.**
+
+| Branch | What's there |
+|---|---|
+| [dinov2-integration](https://github.com/DhruvaRao10/smol-phy-reasoning/tree/dinov2-integration) | **Start here.** data pipeline, evals, fine-tuning results, early vision model code |
+| [data-pipelines](https://github.com/DhruvaRao10/smol-phy-reasoning/tree/data-pipelines) | Dataset building and early GRPO notebook |
+| [eval](https://github.com/DhruvaRao10/smol-phy-reasoning/tree/eval) | First Qwen3-0.6B evaluations |
+
+
 
 
 
