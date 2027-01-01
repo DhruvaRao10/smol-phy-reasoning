@@ -19,7 +19,6 @@
 
 """BLIP-2 model configuration"""
 
-# NEW (absolute imports from installed transformers)
 from transformers.configuration_utils import PreTrainedConfig
 from transformers.models.auto.modeling_auto import MODEL_FOR_CAUSAL_LM_MAPPING_NAMES
 from transformers.utils import logging

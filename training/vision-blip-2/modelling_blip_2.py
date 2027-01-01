@@ -11,7 +11,7 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-
+    
 # Modified by tech_dharmic for physics reasoning research
 # Changes: Integrated DINOv2 vision encoder, modified Q-Former initialization
 # Original source: https://github.com/huggingface/transformers
